@@ -18,7 +18,7 @@ class Personagens(ABC):
         else:
             print(f"O ataque {self.nome} -> {alvo.nome} na pode acontecer! ")
         
-    def receber_dano(self, dano):
+    def _receber_dano(self, dano):
         fator = random.randint(0, dano)
         self.vidas -= fator
         if self.vidas < 0:
