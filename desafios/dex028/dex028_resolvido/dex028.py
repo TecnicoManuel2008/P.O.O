@@ -1,5 +1,4 @@
 class Termostato:
-    
     def __init__(self):
         self.__temperatura = 24
         
@@ -9,20 +8,16 @@ class Termostato:
         
     @temperatura.setter
     def temperatura(self, valor):
-        if valor > 16 and valor < 30:
-           for c in range(16, 30, 0.5):
-               print(c)
-           self.__temperatura = valor
-        elif valor < 16:
+        if valor % 0.5 != 0:
+            raise ValueError(f"Temperatura de {valor}°C e invalida! ")
+            
+        if valor < 16:
             self.__temperatura = 16
         elif valor > 30:
             self.__temperatura = 30
-    
+        else:
+            self.__temperatura = valor
+            
     @property
     def ftemperatura(self):
         return f"{self.__temperatura}°C"
-        
-    @ftemperatura.setter
-    def ftemperatura(self, valor):
-        pass
-        

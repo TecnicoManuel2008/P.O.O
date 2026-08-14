@@ -8,7 +8,7 @@ class ControlRemoto:
     volume_min:int = 1
     volume_max:int = 5
         
-    def __init__(self, canal = 1,volume= 2):
+    def __init__(self, canal: int = 1,volume: int = 2):
         self.canal_atual:int = canal
         self.volume_atual: int= volume
         self.ligado: bool= False

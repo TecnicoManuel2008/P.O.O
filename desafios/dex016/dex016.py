@@ -1,5 +1,5 @@
-from rich import print
-f
+from rich import print, inspect
+
 class Funcionario:
     def __init__(self, nome, setor, cargo):
         self.nome = nome

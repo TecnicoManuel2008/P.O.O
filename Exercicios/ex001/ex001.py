@@ -25,6 +25,7 @@ class User:
     def bienvenue(self):
         print(f"User: {self.nom}, age: {self.nom}")
         
+
 personne = User(nom='Pierre B. puckin', age=22)
 
 setattr(personne, "nom", "teresa")
